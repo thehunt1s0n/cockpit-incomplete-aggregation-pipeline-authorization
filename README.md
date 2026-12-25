@@ -1,4 +1,4 @@
-#  Broken Access Control: incomplete aggregation-pipeline authorization in /api/content/aggregate/{model} allows a read-scoped API key to exfiltrate arbitrary collections (password hashes, API keys, 2FA secrets) - MongoDB backend
+#  Broken Access Control: incomplete aggregation-pipeline authorization
 
 
 
@@ -6,7 +6,7 @@
 
 ## Summary
 
-
+Broken Access Control: incomplete aggregation-pipeline authorization in /api/content/aggregate/{model} allows a read-scoped API key to exfiltrate arbitrary collections (password hashes, API keys, 2FA secrets) - MongoDB backend
 
 ## Disclosure & Acknowledgment
 
