@@ -1,0 +1,1 @@
+# cockpit-incomplete-aggregation-pipeline-authorization
